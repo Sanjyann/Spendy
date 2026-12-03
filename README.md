@@ -1,4 +1,5 @@
 # Spendy
+<<<<<<< HEAD
 
 **Personal Finance, Simplified.**
 
@@ -153,3 +154,6 @@ spendy/
 ### Phase 5 — Budgets, Savings Goals, Analytics, Notifications & Account Settings UI
 - Build **Monthly Budgets**, **Savings Goals**, **Financial Analytics** (Recharts), **Notifications**, and **Account Settings** pages.
 - Perform full end-to-end integration testing, security review, responsive QA, and final documentation updates.
+=======
+A personal expense tracking application built with React, Python Flask and MySQL.
+>>>>>>> 7c257c85aae207eb71f0d5eb6f74eac75217025e
